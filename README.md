@@ -154,11 +154,6 @@ Seven web platforms for the brands of a multi-company group, and a custom Kanban
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brjahanbani/brjahanbani/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/brjahanbani/brjahanbani/output/github-snake.svg" alt="Contribution snake" width="100%" />
-</picture>
-
 **Open to PhD positions in machine learning and data science, from autumn 2027.**
 
 <a href="mailto:babakrad.jahanbani@bahcesehir.edu.tr"><img src="https://img.shields.io/badge/GET_IN_TOUCH_→-D4A84B?style=for-the-badge&labelColor=0A0E16" alt="Get in touch" /></a>
